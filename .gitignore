@@ -1,0 +1,8 @@
+chat_history.db
+__pycache__/
+*.pyc
+.env
+fal_key.py
+*.exe
+dist/
+build/
